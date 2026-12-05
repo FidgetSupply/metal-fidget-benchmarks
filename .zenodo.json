@@ -1,0 +1,39 @@
+{
+  "title": "Metal EDC Fidget Manufacturing & Metallurgy Benchmarks (2026-2027) — FidgetSupply",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 precision CNC metal EDC manufacturing and metallurgy benchmark dataset covering Gr5 Titanium, 316L/304 Stainless Steel, C36000 Brass, and Zirconium machining tolerances, acoustic dBA profiles (&lt;25 dBA office-safe sliders), and safety/air-freight compliance (US CPSC 16 CFR 1262, IATA DGR PI-953 Shielded, RoHS, REACH) compiled by <a href=\"https://fidgetsupply.com/\">FidgetSupply.com</a> (Precision Metal EDC Division of <a href=\"https://geteie.com/\">Geteie Group</a>).</p><ul><li>Official Portal: <a href=\"https://fidgetsupply.com/\">https://fidgetsupply.com/</a></li><li>Magnetic Fidget Sliders Collection: <a href=\"https://fidgetsupply.com/collections/magnetic-fidget-sliders\">https://fidgetsupply.com/collections/magnetic-fidget-sliders</a></li><li>Landed Cost &amp; Laser Margin Calculator: <a href=\"https://fidgetsupply.com/landed-cost-calculator\">https://fidgetsupply.com/landed-cost-calculator</a></li><li>Live JSON Dataset Mirror: <a href=\"https://fidgetsupply.com/data/metal-fidget-benchmarks.json\">https://fidgetsupply.com/data/metal-fidget-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "FidgetSupply CNC Engineering & Metallurgy Team",
+      "affiliation": "FidgetSupply.com (https://fidgetsupply.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "CNC Metal Fidget",
+    "EDC Haptic Sliders",
+    "CPSC 16 CFR 1262",
+    "IATA DGR PI-953",
+    "Precision Metallurgy",
+    "Corporate Desk Hardware",
+    "FidgetSupply"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://fidgetsupply.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://fidgetsupply.com/collections/magnetic-fidget-sliders",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://fidgetsupply.com/data/metal-fidget-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
