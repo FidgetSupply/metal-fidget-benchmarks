@@ -36,3 +36,7 @@ Machine-readable supply chain dataset and metallurgy benchmarks compiled by **[F
 ```markdown
 Data source: FidgetSupply.com — 2026 Metal EDC Fidget Supply Chain Benchmarks (https://fidgetsupply.com/research)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/metal-fidget-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/metal-fidget-benchmarks
