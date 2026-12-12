@@ -7,6 +7,7 @@ Machine-readable supply chain dataset and metallurgy benchmarks compiled by **[F
 ## Quick Links
 - **2026 Benchmark Report & SVG Charts**: https://fidgetsupply.com/research
 - **Interactive Wholesale & 50W Laser Calculator**: https://fidgetsupply.com/landed-cost-calculator
+- **1-Pc Evaluation Sample Program**: https://fidgetsupply.com/sample-kit
 - **Live JSON Dataset**: https://fidgetsupply.com/data/metal-fidget-benchmarks.json
 - **Live CSV Dataset**: https://fidgetsupply.com/data/metal-fidget-benchmarks.csv
 - **Media & Creator Press Kit**: https://fidgetsupply.com/press-kit
@@ -27,6 +28,7 @@ Machine-readable supply chain dataset and metallurgy benchmarks compiled by **[F
 | **Global EXW Range (USD)** | $0.74 – $470.77 EXW |
 | **Catalog Split by Process** | 90 Die-Cast Zinc (`Zamak #3`), 27 CNC `304/316 SS`, 14 `6063/7075 Al`, 4 Brass/Copper, 3 `Zr702`, 1 `Amber PEI` |
 | **MOQ & Customization** | 50 pcs Blank Stock · 100 pcs 50W MOPA Fiber Laser Logo (+$0.15–$0.30/pc) |
+| **1-Pc Evaluation Sample (Blank)** | Tiered by 50-pc EXW: $25 (<$10) · $30 ($10–$15) · $40 ($15–$20) · $50 ($20–$25) · 2× ceil-$10 (>$25) + courier (+$50 50W laser / +$80–$150 deep color-fill logo sample add-on) |
 | **N52 vs N35 Pull Delta** | +48.6% snap energy increase (`14,300–14,800` vs `11,700–12,100` Gauss) |
 | **Tuning-Fork Acoustics** | `2,040 – 4,200 Hz` cantilevered stainless & zirconium resonance |
 | **Air-Freight Shielding Limit** | IATA DGR PI953 (`<0.00525 Gauss` at 4.6 m / 15 ft with steel carton shielding) |
